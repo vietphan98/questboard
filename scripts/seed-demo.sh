@@ -23,7 +23,7 @@ call() {
   local sendflag=()
   [[ -n "$send" ]] && sendflag=(-send "$send")
   pass_for "$key" | gnokey maketx call -pkgpath "$PKG" -func "$fn" "${args[@]}" "${sendflag[@]}" \
-    -gas-fee 30000ugnot -gas-wanted 30000000 -max-deposit 5000000ugnot \
+    -gas-fee "${GAS_FEE:-30000ugnot}" -gas-wanted 30000000 -max-deposit 5000000ugnot \
     -chainid "$CHAINID" -remote "$REMOTE" -insecure-password-stdin "$key" 2>&1 | grep -E "^\(|^OK|rror|panic" | head -2 || true
 }
 
