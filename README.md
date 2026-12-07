@@ -13,8 +13,10 @@ The whole app runs inside gnoweb. There is no separate frontend: every page is t
 | Live board | https://onyx.testnets.gno.land/r/g1cutwg8cgpttefz37d7ylkd6grxux6j6c7fk2mt/questboard |
 | Source on chain | https://onyx.testnets.gno.land/r/g1cutwg8cgpttefz37d7ylkd6grxux6j6c7fk2mt/questboard$source |
 | Built for | [Gnome Tavern hackathon](https://dorahacks.io/hackathon/gnome-tavern/detail) |
+| Demo video | [questboard-demo.mp4](https://github.com/vietphan98/questboard/releases/download/v1.0.0/questboard-demo.mp4) (also on the [v1.0.0 release](https://github.com/vietphan98/questboard/releases/tag/v1.0.0)) |
+| Deploy tx | [GnoScan (Onyx, height 1693770)](https://gnoscan.io/transactions/details?txhash=a8d93f4374542697fa57e3c8aeabd48a83926b44845b207e4290502252cc757f&chainId=onyx-1) |
 
-![Questboard home](docs/screenshots/01-home.png)
+![Questboard home on the Onyx testnet](docs/screenshots/01-home.png)
 
 ## Why
 
@@ -24,6 +26,13 @@ Small tasks around an ecosystem (a translation, a tutorial, a bug hunt, a mascot
 - **Trust-minimised escrow.** The coins never leave the realm until an award or a refund, and the rules fit in a few hundred lines of Gno anyone can read.
 - **Fair refunds.** Backers are tracked one by one, so a cancel or an expiry pays each of them back their exact contribution.
 - **A reason to come back.** Winners earn XP and climb from Tavern Regular to Legend; backers earn renown when quests they funded get done.
+
+## Demo
+
+An 80-second walkthrough of the live realm on Onyx: the board, a quest page, a real `Fund` transaction, an awarded quest, a profile and the hall of heroes.
+
+- Video: [questboard-demo.mp4](https://github.com/vietphan98/questboard/releases/download/v1.0.0/questboard-demo.mp4)
+- Release: [v1.0.0 — Gnome Tavern submission](https://github.com/vietphan98/questboard/releases/tag/v1.0.0)
 
 ## How it works
 

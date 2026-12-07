@@ -25,6 +25,7 @@ call() {
   pass_for "$key" | gnokey maketx call -pkgpath "$PKG" -func "$fn" "${args[@]}" "${sendflag[@]}" \
     -gas-fee "${GAS_FEE:-30000ugnot}" -gas-wanted 30000000 -max-deposit 5000000ugnot \
     -chainid "$CHAINID" -remote "$REMOTE" -insecure-password-stdin "$key" 2>&1 | grep -E "^\(|^OK|rror|panic" | head -2 || true
+  sleep "${TX_PAUSE:-6}"
 }
 
 addr() { gnokey list | awk -v k="$1" '$2==k {for(i=1;i<=NF;i++) if($i=="addr:") print $(i+1)}'; }
