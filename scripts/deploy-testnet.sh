@@ -13,6 +13,6 @@ password() { if [[ -n "$PASS_FILE" ]]; then cat "$PASS_FILE"; else echo ""; fi; 
 password | gnokey maketx addpkg \
   -pkgpath "$PKG" \
   -pkgdir "$ROOT/r/questboard" \
-  -gas-fee 1000000ugnot -gas-wanted 100000000 -max-deposit 50000000ugnot \
+  -gas-fee 2000000ugnot -gas-wanted 200000000 -max-deposit 50000000ugnot \
   -chainid "$CHAINID" -remote "$REMOTE" \
   -insecure-password-stdin "$KEY"
